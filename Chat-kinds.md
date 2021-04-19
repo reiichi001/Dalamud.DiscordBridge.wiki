@@ -30,4 +30,7 @@ cwls6 - Cross-World Linkshell 6
 cwls7 - Cross-World Linkshell 7
 cwls8 - Cross-World Linkshell 8
 e - Echo
+retainersale - Retainer/Item sales
+npctalk - NPC talk text
+npcannounce - NPC talk text that's announced
 ```

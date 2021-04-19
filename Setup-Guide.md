@@ -1,4 +1,4 @@
-Welcome to the 2020 guide for the Dalamud Discord Bridge.
+Welcome to the 2021 guide for the Dalamud Discord Bridge.
 
 Follow these simple and easy-to-understand steps to set up the bridge between Discord and Dalamud.
 
