@@ -91,7 +91,7 @@ To enable this feature in a given channel, type ``xl!toggledf`` command. To turn
 To personalize your experience, you can set prefixes for specific chat kinds.
 <br>
 <br>
-For example, running the command ``xl!setprefix nn 💩`` will cause all Novice Network messages to show up with the ``💩`` emoji.
+For example, running the command ``xl!setprefix e 🥁`` will cause all Echo messages to show up with the ``🥁`` emoji.
 <br>
 You can use this to increase the visibility of incoming messages.
 
