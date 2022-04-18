@@ -1,4 +1,4 @@
-Welcome to the 2021 guide for the Dalamud Discord Bridge.
+Welcome to the 2022 guide for the Dalamud Discord Bridge.
 
 Follow these simple and easy-to-understand steps to set up the bridge between Discord and Dalamud.
 
@@ -79,6 +79,8 @@ Immediately, you will see a list of kinds you just enabled. With ``xl!unsetchann
 <br>
 <br>
 You can set up as many channels as you wish on as many servers as you wish. **Only you will be able to change these settings.**
+<br><br>
+You can find a list of available chat channels [here](https://github.com/reiichi001/Dalamud.DiscordBridge/wiki/Chat-kinds)
 
 ### 7. Set up Duty Finder notifications
 
