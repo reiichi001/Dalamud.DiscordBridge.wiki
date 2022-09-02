@@ -38,7 +38,14 @@ Paste the token you just copied into notepad keep track of it.
 
 **Please take special care: You should never share this secret information with anybody you don't fully trust.**
 
-### 4. Install the software
+### 4. Grant the bot Message Intents
+
+Starting September 2022, Discord no longer allows bots to read messages by default. **You must explicitly grant the bot permission to see messages on your server.**
+
+![image](https://user-images.githubusercontent.com/10376708/188067165-c2ce7c97-30b7-4cb2-ba0d-f727e2d5a6ae.png)
+
+
+### 5. Install the software
 
 In your FFXIV game, please enter the ``/xlplugins`` command into the chat window.
 <br>
@@ -48,7 +55,7 @@ Please click on the "Dalamud Discord Bridge" plugin and then click "Install".
 
 If you receive an error message or cannot install the plugin, please refer to our support staff in our Discord server.
 
-### 5. Set-Up the plugin
+### 6. Set-Up the plugin
 
 In in-game chat, please enter ``/pdiscord``.
 <br>
@@ -66,7 +73,7 @@ We recommend creating a new Discord server for this purpose.
 <br>
 Good job! The plugin is now ready to receive messages to and from Discord.
 
-### 6. Set-Up chat channels
+### 7. Set-Up chat channels
 
 In your discord server, type ``xl!help`` to see a list of available commands.
 <br>
@@ -82,13 +89,13 @@ You can set up as many channels as you wish on as many servers as you wish. **On
 <br><br>
 You can find a list of available chat channels [here](https://github.com/reiichi001/Dalamud.DiscordBridge/wiki/Chat-kinds)
 
-### 7. Set up Duty Finder notifications
+### 8. Set up Duty Finder notifications
 
 The plugin can notify you about Duty Finder finishing its search for a duty.
 <br>
 To enable this feature in a given channel, type ``xl!toggledf`` command. To turn it off, run the command again.
 
-### 8. Set up prefixes
+### 9. Set up prefixes
 
 To personalize your experience, you can set prefixes for specific chat kinds.
 <br>
